@@ -1,0 +1,14 @@
+{
+  "name": "discord-joki-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord untuk order joki dengan slash command",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.0.3"
+  }
+}
